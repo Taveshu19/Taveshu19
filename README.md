@@ -14,7 +14,7 @@ Minha experiência inclui uma solução de contas a pagar em produção em três
 |---|---|---|
 | [Leitura de documentos com IA](https://github.com/Taveshu19/portfolio/blob/main/casos/02-leitura-de-documentos-com-llm.md) | Extração estruturada de notas e boletos com Gemini, validação dos campos e alternativas com XML, texto e OCR. | Estudo de caso da implementação. |
 | [Assistente de IA para consultas](https://github.com/Taveshu19/portfolio/blob/main/casos/03-assistente-de-ia-com-acesso-ao-banco.md) | Consultas com Claude sobre documentos e histórico; leitura restrita e correções sujeitas à confirmação humana. | Arquitetura e decisões de acesso. |
-| [Automação de contas a pagar](https://github.com/Taveshu19/portfolio/blob/main/casos/01-plataforma-notas-fiscais.md) | Fluxo do e-mail à aprovação, conectando Power Automate, SharePoint, banco de dados e Monday.com. | Em produção desde julho de 2026; mais de 800 documentos em três áreas. |
+| [Plataforma de notas fiscais](https://github.com/Taveshu19/plataforma-notas-fiscais) | Do e-mail do fornecedor à escrituração: leitura com IA, aprovação em 11 etapas, contratos, compras e auditoria, com Supabase, Power Automate e Microsoft Graph. | Código, 15 documentos técnicos e [demonstração ao vivo](https://taveshu19.github.io/plataforma-notas-fiscais/) com dados fictícios. Em produção desde julho de 2026, em três áreas. |
 | [Integração com TOTVS Datasul](https://github.com/Taveshu19/portfolio/blob/main/casos/04-integracao-com-erp.md) | Geração de pedidos a partir de notas aprovadas, precedida pela análise de 3.234 registros históricos. | Funcionamento em teste; integração em piloto. |
 | [Plataforma de Medição de Empreiteiros](https://github.com/Taveshu19/plataforma-medicao) | Contratos, medições, aprovações e faturamento para construtoras e empreiteiros. | Projeto pessoal com código aberto, dados de demonstração e testes. |
 
@@ -39,4 +39,4 @@ Uso agentes de IA no desenvolvimento com contexto versionado, especificações e
 
 Para conversar sobre automações, integrações e projetos com IA: [LinkedIn](https://www.linkedin.com/in/gustavo-oliveira-5b0a28321/) ou [e-mail](mailto:gustavossouza0109@gmail.com).
 
-Os projetos profissionais são apresentados em estudos de caso; a plataforma de medição é um projeto pessoal com código público.
+A plataforma de notas fiscais tem código e demonstração públicos, com nomes e dados fictícios. Os outros projetos profissionais são apresentados em estudos de caso. A plataforma de medição é um projeto pessoal com código aberto.
