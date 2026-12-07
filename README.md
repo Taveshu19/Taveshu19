@@ -6,7 +6,7 @@ Transformo processos manuais em sistemas que conectam documentos, dados e equipe
 
 Minha experiência inclui uma solução de contas a pagar em produção em três áreas, com mais de **800 documentos processados**, extração de dados com IA, assistente de consultas e integrações com APIs.
 
-[Portfólio de projetos](https://github.com/Taveshu19/portfolio) · [LinkedIn](https://www.linkedin.com/in/gustavo-oliveira-5b0a28321/) · [Contato por e-mail](mailto:gustavossouza0109@gmail.com)
+[Site de projetos](https://taveshu19.github.io/portfolio-ia/) · [Portfólio de projetos](https://github.com/Taveshu19/portfolio) · [LinkedIn](https://www.linkedin.com/in/gustavo-oliveira-5b0a28321/) · [Contato por e-mail](mailto:gustavossouza0109@gmail.com)
 
 ## Projetos em destaque
 
@@ -17,6 +17,7 @@ Minha experiência inclui uma solução de contas a pagar em produção em três
 | [Plataforma de notas fiscais](https://github.com/Taveshu19/plataforma-notas-fiscais) | Do e-mail do fornecedor à escrituração: leitura com IA, aprovação em 11 etapas, contratos, compras e auditoria, com Supabase, Power Automate e Microsoft Graph. | Código, 15 documentos técnicos e [demonstração ao vivo](https://taveshu19.github.io/plataforma-notas-fiscais/) com dados fictícios. Em produção desde julho de 2026, em três áreas. |
 | [Integração com TOTVS Datasul](https://github.com/Taveshu19/portfolio/blob/main/casos/04-integracao-com-erp.md) | Geração de pedidos a partir de notas aprovadas, precedida pela análise de 3.234 registros históricos. | Funcionamento em teste; integração em piloto. |
 | [Plataforma de Medição de Empreiteiros](https://github.com/Taveshu19/plataforma-medicao) | Contratos, medições, aprovações e faturamento para construtoras e empreiteiros. | Projeto pessoal com código aberto, dados de demonstração e testes. |
+| [Laboratório de projetos 3D](https://taveshu19.github.io/portfolio-ia/) | Seis experimentos que rodam no navegador, cada um com uso prático: avanço de obra e contas a pagar em 3D, esteira de notas fiscais, controle por gestos, jogo e visual sonoro. | Demonstrações ao vivo e código no [portfolio-ia](https://github.com/Taveshu19/portfolio-ia). |
 
 ## Como posso ajudar
 
